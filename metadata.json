@@ -1,0 +1,6 @@
+{
+  "name": "Student Registration Portal",
+  "description": "A modern, responsive student registration portal featuring real-time validation, dynamic live student ID preview, course selection, skill tagging, and registration records management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
